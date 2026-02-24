@@ -1,0 +1,17 @@
+# Hardhat (legacy)
+artifacts/
+cache/
+typechain-types/
+node_modules/
+
+# Foundry
+out/
+cache_forge/
+broadcast/
+lib/
+
+# Environment
+.env
+
+# Scripts
+*.sh

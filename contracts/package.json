@@ -1,0 +1,19 @@
+{
+  "name": "hoodex-contracts",
+  "version": "1.0.0",
+  "description": "HoodEx DEX smart contracts — Spot AMM + Perpetuals on Robinhood Chain",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat ignition deploy ignition/modules/HoodEx.ts --network localhost",
+    "deploy:testnet": "hardhat ignition deploy ignition/modules/HoodEx.ts --network robinhoodTestnet",
+    "node": "hardhat node"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.1.0",
+    "@chainlink/contracts": "^1.3.0",
+    "dotenv": "^16.4.7",
+    "hardhat": "^2.22.0"
+  }
+}
