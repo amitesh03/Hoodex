@@ -19,6 +19,25 @@ HoodEx combines **Uniswap-style spot swaps** and **GMX-style perpetual futures**
 
 ---
 
+## Screenshots
+
+### Markets Overview
+![Markets Dashboard](screenshots/markets.png)
+
+### Trade Interface
+![Trade TSLA](screenshots/trade.png)
+
+### HLP Vault (Pool)
+![HLP Vault](screenshots/pool.png)
+
+### Portfolio
+![Portfolio](screenshots/portfolio.png)
+
+### Leaderboard
+![Leaderboard](screenshots/leaderboard.png)
+
+---
+
 ## Supported Markets
 
 | Token | Spot Swap | Perpetuals |
